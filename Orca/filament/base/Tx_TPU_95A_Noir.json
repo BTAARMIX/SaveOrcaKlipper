@@ -71,7 +71,7 @@
 		"1"
 	],
 	"enable_pressure_advance": [
-		"0"
+		"1"
 	],
 	"eng_plate_temp": [
 		"30"
@@ -80,13 +80,13 @@
 		"30"
 	],
 	"fan_cooling_layer_time": [
-		"100"
+		"30"
 	],
 	"fan_max_speed": [
-		"100"
+		"60"
 	],
 	"fan_min_speed": [
-		"100"
+		"30"
 	],
 	"filament_adaptive_volumetric_speed": [
 		"0"
@@ -122,7 +122,7 @@
 		"1.18"
 	],
 	"filament_deretraction_speed": [
-		"25"
+		"15"
 	],
 	"filament_dev_ams_drying_ams_limitations": [
 		""
@@ -289,7 +289,7 @@
 		"nil"
 	],
 	"filament_retraction_speed": [
-		"25"
+		"15"
 	],
 	"filament_settings_id": [
 		"Tx_TPU_95A_Noir"
@@ -421,7 +421,7 @@
 		"1"
 	],
 	"slow_down_layer_time": [
-		"15"
+		"10"
 	],
 	"slow_down_min_speed": [
 		"10"
