@@ -54,7 +54,7 @@
 		"0"
 	],
 	"detect_narrow_internal_solid_infill": "1",
-	"detect_overhang_wall": "0",
+	"detect_overhang_wall": "1",
 	"detect_thin_wall": "0",
 	"dont_filter_internal_bridges": "disabled",
 	"draft_shield": "disabled",

@@ -18,15 +18,15 @@
 	"bottom_surface_fill_order": "default",
 	"bottom_surface_pattern": "monotonic",
 	"bridge_acceleration": [
-		"1000"
+		"500"
 	],
 	"bridge_angle": "0",
-	"bridge_density": "80%",
-	"bridge_flow": "0.95",
-	"bridge_line_width": "100%",
+	"bridge_density": "120%",
+	"bridge_flow": "1.05",
+	"bridge_line_width": "0.4",
 	"bridge_no_support": "1",
 	"bridge_speed": [
-		"20"
+		"10"
 	],
 	"brim_ears_detection_length": "1",
 	"brim_ears_max_angle": "125",
@@ -175,10 +175,10 @@
 	"interlocking_depth": "2",
 	"interlocking_orientation": "22.5",
 	"internal_bridge_angle": "0",
-	"internal_bridge_density": "80%",
-	"internal_bridge_flow": "0.95",
+	"internal_bridge_density": "90%",
+	"internal_bridge_flow": "1.05",
 	"internal_bridge_speed": [
-		"20"
+		"10"
 	],
 	"internal_solid_filament_id": "0",
 	"internal_solid_infill_acceleration": [
@@ -250,7 +250,7 @@
 		"50%"
 	],
 	"overhang_4_4_speed": [
-		"10"
+		"15"
 	],
 	"overhang_flow_ratio": "1",
 	"overhang_reverse": "0",

@@ -1,0 +1,4 @@
+*.gcode
+.vscode/
+__pycache__/
+*.bak
