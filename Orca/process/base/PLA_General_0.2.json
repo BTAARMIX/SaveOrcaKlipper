@@ -110,7 +110,7 @@
 	"gcode_label_objects": "1",
 	"gyroid_optimized": "0",
 	"high_precision_gcode": "0",
-	"hole_to_polyhole": "1",
+	"hole_to_polyhole": "0",
 	"hole_to_polyhole_max_edges": "50",
 	"hole_to_polyhole_threshold": "0.01",
 	"hole_to_polyhole_twisted": "1",

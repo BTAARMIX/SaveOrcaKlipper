@@ -1,0 +1,18 @@
+{
+	"compatible_printers": [
+		"StealthChanger 2Tool 0.4 nozzle"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_settings_id": [
+		"Overture TPU @System - Copie"
+	],
+	"from": "User",
+	"inherits": "Overture TPU @System",
+	"name": "Overture TPU @System - Copie",
+	"overhang_fan_threshold": [
+		"25%"
+	],
+	"version": "2.4.0.36"
+}
