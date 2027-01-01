@@ -2,3 +2,13 @@
 .vscode/
 __pycache__/
 *.bak
+
+# Secrets and local files
+moonraker.secrets
+.mcp.json
+A_Faire.txt
+*.log
+# Klipper / editor backups
+printer-*.cfg
+*.bkp
+*.old
